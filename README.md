@@ -22,12 +22,3 @@ A lightweight, minimalist Windows desktop productivity and activity tracking tim
 ### Prerequisites
 
 Because GTG Timer is built using standard standard Windows Forms libraries, you do not need Visual Studio, .NET Core, or heavy IDEs to build or run it. It leverages the built-in C# compiler (`csc.exe`) included with modern Windows installations.
-
-### Compilation & Installation
-
-1. Clone or download `GtgTimer.cs` into your local directory.
-2. Place a custom icon file named `app.ico` in the same directory if you want a custom taskbar icon.
-3. Open a **PowerShell** terminal in that directory and execute the following command to compile the source code directly into a standalone windowed application:
-
-```powershell
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:winexe /win32icon:app.ico /out:GtgTimer.exe GtgTimer.cs
